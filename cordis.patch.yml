@@ -1,0 +1,23 @@
+- insert:
+    - id: usage-cost
+      name: '@local/dsh-usage-cost'
+      # Reference prices for the model configured in this profile. Replace them
+      # with the actual rates from your provider. All rates are per 1M tokens.
+      config:
+        currency: "¥"
+        timezone: "Asia/Hong_Kong"
+        peakSchedule:
+          days: ["Mon", "Tue", "Wed", "Thu", "Fri"]
+          windows: ["09:00-12:00", "14:00-18:00"]
+        prices:
+          "telecomjs/deepseek-v4.1-flash-new":
+            peak:
+              input: 0.9
+              cacheRead: 0.018
+              cacheWrite: 0
+              output: 3.6
+            offPeak:
+              input: 0.45
+              cacheRead: 0.009
+              cacheWrite: 0
+              output: 1.8

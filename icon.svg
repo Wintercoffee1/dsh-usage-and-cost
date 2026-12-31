@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Usage and cost">
+  <circle cx="18" cy="18" r="12" fill="#2a7a68"/>
+  <circle cx="18" cy="18" r="9.4" fill="none" stroke="#a9d8cc" stroke-width="1.1" opacity="0.8"/>
+  <path d="M12.9 12.5 18 18.3l5.1-5.8M18 18.3v6.3M14.4 19.8h7.2M14.4 23h7.2" fill="none" stroke="#f7fcfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
